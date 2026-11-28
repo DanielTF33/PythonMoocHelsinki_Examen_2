@@ -9,6 +9,43 @@ Para calcular la potencia solo hay que hacer `resultado = resultado * base` asi 
 
 
 
+### 18_Substring_part_2
+
+### Índices Negativos en Cadenas de Texto
+
+Los índices negativos permiten acceder a los caracteres empezando desde el final de la cadena. Tomando como ejemplo la variable `string = "HOLA"`:
+
+| Letra | Índice positivo | Índice negativo |
+| :---: | :---: | :---: |
+| H | 0 | -4 |
+| O | 1 | -3 |
+| L | 2 | -2 |
+| A | 3 | -1 |
+
+Por tanto:
+* `string[-1:]` devuelve `"A"`.
+* `string[-2:]` devuelve `"LA"`.
+* `string[-3:]` devuelve `"OLA"`.
+* `string[-4:]` devuelve `"HOLA"`.
+
+---
+
+### ¿Cómo funciona `string[-contador:]`?
+
+Al utilizar una variable como índice, podemos modificar dinámicamente la parte de la cadena que queremos extraer.
+
+Si `contador` empieza en 1 y aumenta en cada iteración, ocurre lo siguiente:
+
+| Contador | Expresión | Resultado |
+| :---: | :--- | :--- |
+| 1 | `string[-1:]` | `"A"` |
+| 2 | `string[-2:]` | `"LA"` |
+| 3 | `string[-3:]` | `"OLA"` |
+| 4 | `string[-4:]` | `"HOLA"` |
+
+De esta manera, en cada iteración se extrae un carácter más desde el final de la cadena hacia el principio.
+
+
 ### 23_Multiplication
 
 ```
